@@ -17,7 +17,7 @@
     },
     "require-dev": {
         "phpstan/phpstan": "^2.4.0",
-        "phpstan/phpstan-phpunit": "^2.1.7",
+        "phpstan/phpstan-phpunit": "^2.1.8",
         "phpunit/phpunit": "^13.5.1"
     },
     "autoload": {
